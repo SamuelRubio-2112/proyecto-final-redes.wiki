@@ -179,7 +179,6 @@ PC4  <------------------------ "ACK <seq>" -------------------- Relay <---------
 **Ejemplos de instrucciones enviadas (Claude):**
 > "Realiza un análisis detallado de todo el proyecto y de lo que le corresponde específicamente a mi rol (Persona 4)… Proporciona un glosario completo de términos técnicos…"
 > "No entiendo qué es ACK, Relay, SYN, PSH, FIN, RST, DMZ."
-> "Necesito el guion… no solo con lo que debemos decir, sino con lo que debemos hacer, paso a paso."
 
 **Cómo se validó:** se revisaron las configuraciones con comandos `show` en los equipos, se repitieron pings y pruebas de navegador, se comprobaron las asociaciones IPsec y las sesiones TCP (`netstat`), y se observaron los mensajes en modo Simulation. Las explicaciones se contrastaron con la documentación de Cisco y las RFC citadas. El equipo revisó y es responsable de sustentar cada resultado.
 
